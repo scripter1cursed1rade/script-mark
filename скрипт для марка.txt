@@ -1,0 +1,21 @@
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/Robojini/Tuturial_UI_Library/main/UI_Template_1"))()
+
+local Window = Library.CreateLib("Script for Mark Djumaev (Private Edition)", "RJTheme7")
+
+local Tab = Window:NewTab("ДЮП БУРГЕРОВ")
+
+local Section = Tab:NewSection("Выбирай между ростикс, бургер кинг, вкусно и точка")
+
+Section:NewButton("КНОПКА ДЛЯ ЗАКЛЮЧЕНИЯ УГОВОРА", "ЖИРНЫЙ", function()
+	print("MOM DIED")
+end)
+
+local Section = Tab:NewSection("ВЫЗВАТЬ ШЛЮХУ (В ЭТОЙ КАТЕГОРИИ ЕСТЬ СВОБОДНЫЕ ПРОСТИТУТКИ")
+
+Section:NewButton("МАМА МАРКА", "ЖИРНЫЙ", function()
+	print("MOM DIED")
+end)
+
+Section:NewButton("МАРК ДЖУМАЕВ", "ЖИРНЫЙ", function()
+	print("MOM DIED")
+end)
